@@ -13,7 +13,7 @@ h1 {
   font-size: 40px;
 }
 
-/* Input card */
+
 .card {
   width: 300px;
   margin: 20px auto;
@@ -23,7 +23,7 @@ h1 {
   box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
 }
 
-/* Input field */
+
 input {
   width: 100%;
   padding: 8px;
@@ -33,7 +33,7 @@ input {
   border: 1px solid #ccc;
 }
 
-/* Button */
+
 button {
   padding: 8px 12px;
   border: none;
@@ -41,7 +41,7 @@ button {
   cursor: pointer;
 }
 
-/* Add button */
+
 .btn-primary {
   background: #007bff;
   color: white;
@@ -51,7 +51,7 @@ button {
   background: #0056b3;
 }
 
-/* Food cards container */
+
 .row {
   display: flex;
   justify-content: center;
@@ -59,7 +59,7 @@ button {
   gap: 20px;
 }
 
-/* Food card */
+
 .food-card {
   background: #f5d7b5;
   padding: 15px;
@@ -70,13 +70,13 @@ button {
   transition: 0.3s;
 }
 
-/* Hover effect */
+
 .food-card:hover {
   transform: scale(1.05);
   box-shadow: 0 0 25px rgba(255, 0, 0, 0.6);
 }
 
-/* Food image */
+
 .food-img {
   width: 100%;
   height: 150px;
@@ -85,7 +85,7 @@ button {
   margin-bottom: 10px;
 }
 
-/* Add button inside card */
+
 .btn-danger {
   background: crimson;
   color: white;
@@ -95,7 +95,7 @@ button {
   background: darkred;
 }
 
-/* Food list */
+
 ul {
   list-style: none;
   padding: 0;
@@ -111,7 +111,7 @@ ul li {
   box-shadow: 0 0 5px rgba(0,0,0,0.1);
 }
 
-/* Total calories */
+
 h4 {
   text-align: center;
   margin-top: 20px;
