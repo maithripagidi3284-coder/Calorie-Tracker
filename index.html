@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="text-center">Calorie Tracker</h1>
+    </header>
+    <main>
+        <div class="card p-3 mt-4">
+            <label>Food Name</label>
+            <input type="text" id="foodName" class="form-control mb-2" placeholder="Enter food name">
+<button class="btn btn-primary" onclick="addFood()">Add Food</button>
+    <ul id="foodlist" class="list-group mt-4"></ul>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="food-card text-center">
+                    <img src="applee.jpg" class="food-img">
+                    <h4>Apple</h4>
+                    <button onclick="addFood('Apple')" class="btn btn-danger">
+                        ❤️Add
+                    </button>
+                </div>
+            </div>
+    <div class="col-md-3">
+        <div class="food-card text-center">
+            <img src="bananaaa.avif" class="food-img">
+            <h4>Banana</h4>
+            <button onclick="addFood('Banana')" class="btn btn-danger">
+                ❤️Add
+            </button>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="food-card text-center">
+            <img src="milkk.jpg" class="food-img">
+            <h4>Milk</h4>
+            <button onclick="addFood('Milk')" class="btn btn-danger">
+                ❤️Add
+            </button>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="food-card text-center">
+            <img src="riceeee.jpg" class="food-img">
+            <h4>Rice</h4>
+            <button onclick="addFood('Rice')" class="btn btn-danger">
+                ❤️Add
+            </button>
+        </div>
+    </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+  <h3>Your List</h3>
+  <ul id="foodList"></ul>
+</div>
+    <h4 class="mt-3">
+        Total Calories:<span id="total">0</span>
+    </h4>
+    <p id="Loading" class="text-center mt-2" style="display:none;">
+        Fetching calories:
+    </p>
+    <p id="error" class="text-danger text-center"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
